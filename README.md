@@ -1,19 +1,19 @@
-# AI Image Generation SaaS Template
+﻿# AI Image Generation SaaS Template
 
 A production-ready Next.js 15 SaaS template for building AI-powered image generation applications. Ship your AI startup in hours, not weeks.
 
 ![preview](preview.png)
 
-## 🚀 Features
+## 馃殌 Features
 
 ### Core Features
-- ✅ **AI Image Generation** - Multiple AI providers (Evolink, Google Gemini, etc.)
-- ✅ **Text-to-Image & Image-to-Image** - Full support for both generation modes
-- ✅ **Prompt Enhancement** - AI-powered prompt optimization
-- ✅ **Multi-language Support** - Built-in i18n with English and Chinese
-- ✅ **Authentication** - NextAuth with Google OAuth integration
-- ✅ **Responsive Design** - Mobile-first, works on all devices
-- ✅ **Modern UI** - Beautiful components with Shadcn UI and Tailwind CSS
+- 鉁?**AI Image Generation** - Multiple AI providers (Evolink, Google Gemini, etc.)
+- 鉁?**Text-to-Image & Image-to-Image** - Full support for both generation modes
+- 鉁?**Prompt Enhancement** - AI-powered prompt optimization
+- 鉁?**Multi-language Support** - Built-in i18n with English and Chinese
+- 鉁?**Authentication** - NextAuth with Google OAuth integration
+- 鉁?**Responsive Design** - Mobile-first, works on all devices
+- 鉁?**Modern UI** - Beautiful components with Shadcn UI and Tailwind CSS
 
 ### Technical Stack
 - **Framework**: Next.js 15 (App Router) + React 19
@@ -25,7 +25,7 @@ A production-ready Next.js 15 SaaS template for building AI-powered image genera
 - **AI Integration**: Vercel AI SDK
 - **Deployment**: Vercel, Cloudflare Pages, or Docker
 
-## 📦 Quick Start
+## 馃摝 Quick Start
 
 ### Prerequisites
 - Node.js 18+
@@ -72,7 +72,7 @@ pnpm dev
 
 Open [http://localhost:3006](http://localhost:3006) to see your app.
 
-## 🎨 Customization
+## 馃帹 Customization
 
 ### 1. Branding & Theme
 
@@ -112,7 +112,7 @@ EVOLINK_API_URL="https://api.evolink.ai"
    - Production: `https://yourdomain.com/api/auth/callback/google`
 4. Copy Client ID and Secret to `.env.local`
 
-## 🛠️ Development
+## 馃洜锔?Development
 
 ### Available Scripts
 
@@ -127,26 +127,26 @@ pnpm analyze      # Analyze bundle size
 ### Project Structure
 
 ```
-├── app/
-│   ├── [locale]/           # Localized routes
-│   │   ├── (default)/      # Main app pages
-│   │   ├── (admin)/        # Admin dashboard
-│   │   └── (console)/      # User console
-│   └── api/                # API routes
-│       └── ai/             # AI generation endpoints
-├── components/
-│   ├── ui/                 # Shadcn UI components
-│   ├── blocks/             # Reusable page sections
-│   └── auth/               # Authentication components
-├── lib/                    # Utility libraries
-├── i18n/                   # Internationalization
-│   ├── messages/           # Global translations
-│   └── pages/              # Page-specific translations
-├── types/                  # TypeScript definitions
-└── public/                 # Static assets
+鈹溾攢鈹€ app/
+鈹?  鈹溾攢鈹€ [locale]/           # Localized routes
+鈹?  鈹?  鈹溾攢鈹€ (default)/      # Main app pages
+鈹?  鈹?  鈹溾攢鈹€ (admin)/        # Admin dashboard
+鈹?  鈹?  鈹斺攢鈹€ (console)/      # User console
+鈹?  鈹斺攢鈹€ api/                # API routes
+鈹?      鈹斺攢鈹€ ai/             # AI generation endpoints
+鈹溾攢鈹€ components/
+鈹?  鈹溾攢鈹€ ui/                 # Shadcn UI components
+鈹?  鈹溾攢鈹€ blocks/             # Reusable page sections
+鈹?  鈹斺攢鈹€ auth/               # Authentication components
+鈹溾攢鈹€ lib/                    # Utility libraries
+鈹溾攢鈹€ i18n/                   # Internationalization
+鈹?  鈹溾攢鈹€ messages/           # Global translations
+鈹?  鈹斺攢鈹€ pages/              # Page-specific translations
+鈹溾攢鈹€ types/                  # TypeScript definitions
+鈹斺攢鈹€ public/                 # Static assets
 ```
 
-## 🚢 Deployment
+## 馃殺 Deployment
 
 ### Deploy to Vercel (Recommended)
 
@@ -181,7 +181,7 @@ docker build -f Dockerfile -t ai-image-saas:latest .
 docker run -p 3000:3000 ai-image-saas:latest
 ```
 
-## 📝 Environment Variables Reference
+## 馃摑 Environment Variables Reference
 
 ### Required Variables
 
@@ -203,7 +203,7 @@ docker run -p 3000:3000 ai-image-saas:latest
 | `STRIPE_PUBLIC_KEY` | Stripe publishable key | - |
 | `STRIPE_PRIVATE_KEY` | Stripe secret key | - |
 
-## 🎯 AI Provider Integration
+## 馃幆 AI Provider Integration
 
 ### Currently Supported
 
@@ -219,7 +219,7 @@ docker run -p 3000:3000 ai-image-saas:latest
 
 See `CLAUDE.md` for detailed implementation guidance.
 
-## 🌐 Internationalization
+## 馃寪 Internationalization
 
 Add new languages:
 
@@ -229,15 +229,15 @@ Add new languages:
    - `i18n/pages/landing/{locale}.json`
 3. Update language selector in navigation
 
-## 🤝 Contributing
+## 馃 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
+## 馃搫 License
 
 This project is licensed under the terms specified in the [LICENSE](LICENSE) file.
 
-## 🔗 Resources
+## 馃敆 Resources
 
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Shadcn UI](https://ui.shadcn.com/)
@@ -245,7 +245,7 @@ This project is licensed under the terms specified in the [LICENSE](LICENSE) fil
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vercel AI SDK](https://sdk.vercel.ai/)
 
-## 💬 Support
+## 馃挰 Support
 
 - Documentation: [Coming Soon]
 - Issues: [GitHub Issues](https://github.com/yourusername/ai-image-saas/issues)
@@ -253,4 +253,4 @@ This project is licensed under the terms specified in the [LICENSE](LICENSE) fil
 
 ---
 
-Built with ❤️ using Next.js 15 and modern web technologies
+Built with 鉂わ笍 using Next.js 15 and modern web technologies
