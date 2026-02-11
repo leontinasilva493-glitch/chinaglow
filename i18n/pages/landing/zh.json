@@ -1,0 +1,182 @@
+﻿{
+  "template": "ChinaGlow-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "ChinaGlow",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "ChinaGlow"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "???",
+          "url": "/?tab=text-to-image#home-generator",
+          "icon": "RiImageAiLine"
+        },
+        {
+          "title": "???",
+          "url": "/?tab=image-to-image#home-generator",
+          "icon": "RiImageEditLine"
+        },
+        {
+          "title": "??",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "homepage": {
+    "hero": {
+      "title_free": "免费",
+      "title_main": "与AI并肩创作,让灵感照进现实。",
+      "title_generator": "生成器",
+      "subtitle": "从创意到作品,ChinaGlow 点燃你的创作激情。",
+      "description": "即时将任何图像转换为详细提示词。完美支持 Midjourney、DALL-E、Stable Diffusion 等。",
+      "try_now": "立即试用！",
+      "tutorials": "教程"
+    },
+    "features": {
+      "image_to_prompt": {
+        "title": "图像转提示词",
+        "description": "高级图像转提示词生成器 - 即时将任何图像转换为详细的 AI 提示词"
+      },
+      "ai_image_generate": {
+        "title": "AI 图像生成",
+        "description": "使用先进模型将文本提示词转换为令人惊艳的 AI 生成图像"
+      },
+      "ai_video_generate": {
+        "title": "AI 视频生成",
+        "description": "使用前沿视频模型从文本或图像创建精彩的 AI 生成视频"
+      }
+    },
+    "suite": {
+      "title": "专业的图像转提示词生成器套件",
+      "description": "最全面的图像提示词生成器工具包 - 从图像到提示词，再到图像"
+    },
+    "why_choose": {
+      "title": "为什么选择我们的图像转提示词生成器？",
+      "what_is": {
+        "title": "什么是图像转提示词？",
+        "text_1": "图像转提示词",
+        "text_2": "技术使用先进的 AI 分析任何图像并生成详细的文本描述，可用作 AI 艺术生成器的提示词。我们的",
+        "text_3": "图像转提示词生成器",
+        "text_4": "支持所有主流平台，包括 Midjourney、DALL-E 和 Stable Diffusion。",
+        "text_5": "无论您是想重现风格、理解构图还是生成类似的艺术作品，我们的",
+        "text_6": "图像提示词",
+        "text_7": "工具都能提供完美的解决方案。"
+      },
+      "how_works": {
+        "title": "我们的提示词生成器如何工作",
+        "text_1": "我们的",
+        "text_2": "提示词生成器",
+        "text_3": "使用最先进的视觉 AI 模型在多个层面理解图像 - 从基本对象和场景到艺术风格、构图和情绪。",
+        "step_1": "将任何图像上传到我们的图像提示词分析器",
+        "step_2": "AI 处理并提取详细描述",
+        "step_3": "接收为您首选 AI 工具优化的提示词",
+        "step_4": "使用生成的提示词创建新的 AI 艺术作品"
+      },
+      "features_section": {
+        "title": "我们的图像转提示词生成器功能",
+        "accurate_analysis_title": "✨ 精确的图像分析",
+        "accurate_analysis_desc": "我们的图像转提示词 AI 准确识别对象、风格、颜色和构图",
+        "fast_generation_title": "🚀 快速提示词生成",
+        "fast_generation_desc": "使用我们优化的提示词生成器引擎，在几秒钟内生成图像提示词",
+        "multi_platform_title": "🎨 多平台支持",
+        "multi_platform_desc": "为 Midjourney、DALL-E、Stable Diffusion 等优化的图像提示词",
+        "customizable_title": "🔧 可定制输出",
+        "customizable_desc": "为不同风格和细节级别调整提示词生成器设置",
+        "smart_enhancement_title": "💡 智能增强",
+        "smart_enhancement_desc": "我们的图像转提示词生成器自动添加艺术关键词",
+        "free_to_use_title": "🆓 免费使用",
+        "free_to_use_desc": "完全免费开始使用我们的图像提示词生成器，无需信用卡"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1_question": "什么是图像转提示词生成器？",
+      "q1_answer": "图像转提示词生成器是一个 AI 工具，可以分析图像并将其转换为详细的文本描述（提示词），可用于 Midjourney、DALL-E 或 Stable Diffusion 等 AI 图像生成工具。",
+      "q2_question": "图像提示词生成的准确度如何？",
+      "q2_answer": "我们的图像转提示词技术使用先进的 AI 模型，在识别对象、风格、颜色、构图和艺术元素方面实现高精度，为 AI 艺术生成提供详细且可用的提示词。",
+      "q3_question": "我可以在任何 AI 工具上使用生成的提示词吗？",
+      "q3_answer": "是的！我们的提示词生成器创建通用的图像提示词，可与所有主流 AI 艺术平台配合使用，包括 Midjourney、DALL-E、Stable Diffusion、Leonardo AI 等。",
+      "q4_question": "图像转提示词生成器免费吗？",
+      "q4_answer": "是的，我们的基础图像转提示词生成器完全免费使用。我们为需要高级提示词生成功能的专业用户提供付费功能。"
+    }
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "ChinaGlow",
+      "description": "使用我们的 AI 驱动的提示词生成工具，将您的创意愿景变为现实。将图片转换为提示词，增强文本提示词，并生成惊艳的视觉效果。",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "ChinaGlow"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • ChinaGlow 保留所有权利。  pixmind.service@aimix.pro",
+    "nav": {
+      "items": [
+        {
+          "title": "??",
+          "children": [
+            {
+              "title": "???",
+              "url": "/?tab=text-to-image#home-generator",
+              "target": "_self"
+            },
+            {
+              "title": "???",
+              "url": "/?tab=image-to-image#home-generator",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "??",
+          "children": [
+            {
+              "title": "??",
+              "url": "/pricing",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "??",
+          "children": [
+            {
+              "title": "????",
+              "url": "/privacy-policy",
+              "target": "_self"
+            },
+            {
+              "title": "????",
+              "url": "/terms-of-service",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "邮箱",
+          "icon": "RiMailLine",
+          "url": "mailto:pixmind.service@aimix.pro",
+          "target": "_self"
+        }
+      ]
+    }
+  }
+}

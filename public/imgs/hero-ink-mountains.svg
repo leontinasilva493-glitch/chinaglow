@@ -1,0 +1,15 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="inkWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2424" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2b2424" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="inkWash2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2d2d" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b2d2d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="none"/>
+  <path d="M0 680 L160 600 L320 640 L460 560 L640 620 L780 540 L940 600 L1100 520 L1260 610 L1420 560 L1600 640 L1600 900 L0 900 Z" fill="url(#inkWash)"/>
+  <path d="M0 740 L200 680 L380 710 L520 640 L700 700 L860 640 L1020 700 L1180 640 L1380 700 L1600 660 L1600 900 L0 900 Z" fill="url(#inkWash2)"/>
+</svg>
